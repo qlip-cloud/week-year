@@ -8,6 +8,8 @@ from temporal_table.temporal_table.use_case.import_sales_order import __transfor
 
 @frappe.whitelist()
 def updt_delivery_date(company):
+    # Se deshabilita hasta que se ajuste el código para evitar vulnerabilidad en caso de necesitarse activar
+    frappe.throw(_("This process is temporarily disabled."))
 
     try:
 
